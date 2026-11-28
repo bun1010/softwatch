@@ -16,10 +16,10 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 47640,
-    "ratio90": 1.4911178898259456,
-    "share90": 0.29410154749510276,
-    "artifacts_new_120d": 122,
+    "stars": 47677,
+    "ratio90": 1.5502388189318288,
+    "share90": 0.29482602817572207,
+    "artifacts_new_120d": 123,
     "domains_90d": []
   },
   {
@@ -39,7 +39,7 @@
       "acceleration_unavailable"
     ],
     "surge_status": "unavailable",
-    "stars": 23166,
+    "stars": 24256,
     "ratio90": null,
     "share90": null,
     "artifacts_new_120d": 111,
@@ -61,10 +61,10 @@
       "velocity_unavailable",
       "acceleration_unavailable"
     ],
-    "surge_status": "unavailable",
-    "stars": 11284,
-    "ratio90": null,
-    "share90": null,
+    "surge_status": "measured",
+    "stars": 11293,
+    "ratio90": 0.9390583340658056,
+    "share90": 0.15124358321821893,
     "artifacts_new_120d": 29,
     "domains_90d": []
   },
@@ -86,7 +86,7 @@
       "unmeasurable_small_base"
     ],
     "surge_status": "unmeasurable_small_base",
-    "stars": 6840,
+    "stars": 6850,
     "ratio90": null,
     "share90": null,
     "artifacts_new_120d": 25,
@@ -109,10 +109,10 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 266586,
-    "ratio90": 0.6222758887171559,
-    "share90": 0.15198898938227515,
-    "artifacts_new_120d": 124,
+    "stars": 266700,
+    "ratio90": 0.6278167115902968,
+    "share90": 0.15112781878822037,
+    "artifacts_new_120d": 125,
     "domains_90d": []
   },
   {
@@ -132,10 +132,10 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 15383,
-    "ratio90": 2.879340853793409,
-    "share90": 0.4914197764115706,
-    "artifacts_new_120d": 70,
+    "stars": 15508,
+    "ratio90": 2.9257004844406596,
+    "share90": 0.4944516297481217,
+    "artifacts_new_120d": 73,
     "domains_90d": []
   },
   {
@@ -155,14 +155,14 @@
       "acceleration_unavailable"
     ],
     "surge_status": "unavailable",
-    "stars": 31657,
+    "stars": 31759,
     "ratio90": null,
     "share90": null,
     "artifacts_new_120d": 102,
     "domains_90d": []
   },
   {
-    "full_name": "sgl-project/sglang",
+    "full_name": "promptfoo/promptfoo",
     "class": "watch",
     "score": 40.0,
     "reason": "score",
@@ -178,10 +178,10 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 39133,
-    "ratio90": 3.283810378759105,
-    "share90": 0.22440216991184603,
-    "artifacts_new_120d": 112,
+    "stars": 27781,
+    "ratio90": 1.8951439721061254,
+    "share90": 0.1936446666493642,
+    "artifacts_new_120d": 104,
     "domains_90d": []
   },
   {
@@ -201,9 +201,9 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 33118,
-    "ratio90": 3.014930431344492,
-    "share90": 0.37781855828283706,
+    "stars": 33193,
+    "ratio90": 3.0684014869888454,
+    "share90": 0.37975522566520015,
     "artifacts_new_120d": 100,
     "domains_90d": []
   }
