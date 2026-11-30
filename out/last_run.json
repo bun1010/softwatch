@@ -1,9 +1,9 @@
 {
-  "run_id": "20261129T1540",
-  "finished_at": "2026-11-29T15:40:21Z",
+  "run_id": "20261130T1926",
+  "finished_at": "2026-11-30T19:26:02Z",
   "ok": true,
   "canary_ok": true,
-  "canary_value": 91,
+  "canary_value": 125,
   "repos_measured": 17,
   "alerts": [],
   "budget_used": {
@@ -15,6 +15,6 @@
     "BaaRai/ARTEX: surge measurement failed (no year label to anchor the date axis)",
     "hypit-ai/hypit: surge measurement failed (no year label to anchor the date axis)",
     "meta/astryx: surge measurement failed (no year label to anchor the date axis)",
-    "promptfoo/promptfoo: surge measurement failed (star-history promptfoo/promptfoo: HTTP 403)"
+    "ollama/ollama: surge measurement failed (star-history ollama/ollama: HTTP 403)"
   ]
 }
