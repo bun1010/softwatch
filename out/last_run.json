@@ -1,9 +1,9 @@
 {
-  "run_id": "20261205T1544",
-  "finished_at": "2026-12-05T15:44:14Z",
+  "run_id": "20261206T1545",
+  "finished_at": "2026-12-06T15:45:45Z",
   "ok": true,
   "canary_ok": true,
-  "canary_value": 115,
+  "canary_value": 90,
   "repos_measured": 17,
   "alerts": [],
   "budget_used": {
@@ -12,9 +12,12 @@
     "hn": 18
   },
   "errors": [
-    "AstrBotDevs/AstrBot: surge measurement failed (star-history AstrBotDevs/AstrBot: HTTP 403)",
     "BaaRai/ARTEX: surge measurement failed (no year label to anchor the date axis)",
+    "chromium/chromium: surge measurement failed (star-history chromium/chromium: HTTP 403)",
     "hypit-ai/hypit: surge measurement failed (no year label to anchor the date axis)",
-    "meta/astryx: surge measurement failed (no year label to anchor the date axis)"
+    "meta/astryx: surge measurement failed (no year label to anchor the date axis)",
+    "metabase/metabase: surge measurement failed (star-history metabase/metabase: HTTP 403)",
+    "omacom/omarchy: surge measurement failed (star-history omacom/omarchy: HTTP 403)",
+    "zed-industries/zed: surge measurement failed (star-history zed-industries/zed: HTTP 403)"
   ]
 }

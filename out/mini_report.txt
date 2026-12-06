@@ -1,45 +1,45 @@
-Softwatch mini report, 04 Dec 2026 15:02 UTC
+Softwatch mini report, 06 Dec 2026 15:49 UTC
 
-Run 20261204T1458: 17 repos measured, 0 alerts.
+Run 20261206T1545: 17 repos measured, 0 alerts.
 
 BaaRai/ARTEX (Go)
 https://github.com/BaaRai/ARTEX
 ARTEX: AI autonomous penetration testing system. Self-hosted, model-agnostic, evidence-backed findings. Community continuation of Autumn-27/ARTEX, AG…
-Stars: 31957; surge test: too_young; class: watch
+Stars: 33213; surge test: too_young; class: watch
+
+sgl-project/sglang (Python)
+https://github.com/sgl-project/sglang
+SGLang is a high-performance serving framework for large language models and multimodal models.
+Stars: 39467; last 90 days vs prior 90 days: 3.18x; class: watch
 
 backnotprop/plannotator (TypeScript)
 https://github.com/backnotprop/plannotator
 The workspace to stay in the loop and on top of agents - shape, decide, plan, annotate, review code, share with team, and send all feedback to agents…
-Stars: 16465; last 90 days vs prior 90 days: 4.10x; class: watch
+Stars: 16690; last 90 days vs prior 90 days: 4.13x; class: watch
 
 AstrBotDevs/AstrBot (Python)
 https://github.com/AstrBotDevs/AstrBot
 AI Agent Assistant & development framework that integrates lots of IM platforms, LLMs, plugins and AI feature, and can be your openclaw alternative. ✨
-Stars: 47945; last 90 days vs prior 90 days: 1.65x; class: watch
+Stars: 48019; last 90 days vs prior 90 days: 1.72x; class: watch
 
 trycua/cua (Rust)
 https://github.com/trycua/cua
 Scale computer-use 2.0 with open-source drivers, cross-OS sandboxes, and benchmarks for training, evaluation, and data generation.
-Stars: 34205; last 90 days vs prior 90 days: 3.27x; class: watch
+Stars: 34528; last 90 days vs prior 90 days: 3.36x; class: watch
 
 promptfoo/promptfoo (TypeScript)
 https://github.com/promptfoo/promptfoo
 Test your prompts, agents, and RAGs. Red teaming/pentesting/vulnerability scanning for AI. Compare performance of GPT, Claude, Gemini, DeepSeek, and…
-Stars: 28002; last 90 days vs prior 90 days: 1.94x; class: watch
+Stars: 28060; last 90 days vs prior 90 days: 1.96x; class: watch
 
 Gaurav-Gosain/tuios (Go)
 https://github.com/Gaurav-Gosain/tuios
 A terminal window manager that knows what your agents are doing. Tiling panes, workspaces, sessions that survive restarts, and one Inbox for every co…
-Stars: 6897; last 90 days vs prior 90 days: 4.38x; class: watch
+Stars: 6909; last 90 days vs prior 90 days: 4.07x; class: watch
 
 hypit-ai/hypit (TypeScript)
 https://github.com/hypit-ai/hypit
 Clone any viral video with AI agents. Not just a script, the whole workflow: swap the face, the words, the B-roll, ship 100 variants in one command,…
-Stars: 32389; surge test: too_young; class: watch
-
-CyberTimon/RapidRAW (TypeScript)
-https://github.com/CyberTimon/RapidRAW
-A beautiful, non-destructive, and GPU-accelerated RAW image editor built with performance in mind.
-Stars: 11397; last 90 days vs prior 90 days: 0.97x; class: watch
+Stars: 32574; surge test: too_young; class: watch
 
 Showing 8 of 17 tracked repos.
