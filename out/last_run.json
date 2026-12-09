@@ -1,9 +1,9 @@
 {
-  "run_id": "20261208T1841",
-  "finished_at": "2026-12-08T18:41:10Z",
+  "run_id": "20261209T2116",
+  "finished_at": "2026-12-09T21:16:08Z",
   "ok": true,
   "canary_ok": true,
-  "canary_value": 171,
+  "canary_value": 152,
   "repos_measured": 17,
   "alerts": [],
   "budget_used": {
