@@ -1,0 +1,5 @@
+Softwatch monthly review (2026-12-09)
+Classes in latest run: dormant 54, rejected 164, watch 241
+Predictions logged: 10
+Precision: not measured yet. Shadow controls and outcome labels are not implemented.
+Outcomes at 90/180 days: not implemented in this version.
