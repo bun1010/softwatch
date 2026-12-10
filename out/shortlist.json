@@ -16,10 +16,10 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 48207,
-    "ratio90": 1.8230661793111653,
-    "share90": 0.28949110664647093,
-    "artifacts_new_120d": 120,
+    "stars": 48249,
+    "ratio90": 1.8487810035950585,
+    "share90": 0.2887766119087587,
+    "artifacts_new_120d": 119,
     "domains_90d": []
   },
   {
@@ -39,7 +39,7 @@
       "acceleration_unavailable"
     ],
     "surge_status": "unavailable",
-    "stars": 35626,
+    "stars": 36463,
     "ratio90": null,
     "share90": null,
     "artifacts_new_120d": 113,
@@ -62,9 +62,9 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 11469,
-    "ratio90": 0.9067455304730343,
-    "share90": 0.14395757899780362,
+    "stars": 11478,
+    "ratio90": 0.911831934795033,
+    "share90": 0.14306337534425134,
     "artifacts_new_120d": 31,
     "domains_90d": []
   },
@@ -85,10 +85,10 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 6945,
-    "ratio90": 4.023165290040828,
-    "share90": 0.49991388117489677,
-    "artifacts_new_120d": 24,
+    "stars": 6953,
+    "ratio90": 3.9862126120696137,
+    "share90": 0.499338182727631,
+    "artifacts_new_120d": 23,
     "domains_90d": []
   },
   {
@@ -108,10 +108,10 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 269638,
-    "ratio90": 0.645140282139895,
-    "share90": 0.1449108004765247,
-    "artifacts_new_120d": 122,
+    "stars": 270185,
+    "ratio90": 0.6518167792732887,
+    "share90": 0.14454032296356006,
+    "artifacts_new_120d": 123,
     "domains_90d": []
   },
   {
@@ -131,10 +131,10 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 17047,
-    "ratio90": 3.9658591488905586,
-    "share90": 0.5237556953426877,
-    "artifacts_new_120d": 67,
+    "stars": 17151,
+    "ratio90": 4.056992841829877,
+    "share90": 0.5268701288307681,
+    "artifacts_new_120d": 65,
     "domains_90d": []
   },
   {
@@ -154,33 +154,10 @@
       "acceleration_unavailable"
     ],
     "surge_status": "unavailable",
-    "stars": 32974,
+    "stars": 33114,
     "ratio90": null,
     "share90": null,
     "artifacts_new_120d": 102,
-    "domains_90d": []
-  },
-  {
-    "full_name": "promptfoo/promptfoo",
-    "class": "watch",
-    "score": 40.0,
-    "reason": "score",
-    "components": {
-      "velocity": 0.0,
-      "acceleration": 0.0,
-      "switching": 25,
-      "substance": 15,
-      "confirmation": 0.0
-    },
-    "flags": [
-      "velocity_unavailable",
-      "acceleration_unavailable"
-    ],
-    "surge_status": "measured",
-    "stars": 28192,
-    "ratio90": 1.9618534482758676,
-    "share90": 0.193300039323171,
-    "artifacts_new_120d": 104,
     "domains_90d": []
   },
   {
@@ -200,9 +177,9 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 39624,
-    "ratio90": 2.997584856396869,
-    "share90": 0.21670332812737833,
+    "stars": 39669,
+    "ratio90": 2.998107049608354,
+    "share90": 0.21674097657752134,
     "artifacts_new_120d": 111,
     "domains_90d": []
   },
@@ -223,9 +200,9 @@
       "acceleration_unavailable"
     ],
     "surge_status": "measured",
-    "stars": 35243,
-    "ratio90": 3.4401387393852416,
-    "share90": 0.4071838014871534,
+    "stars": 35385,
+    "ratio90": 3.365695286524545,
+    "share90": 0.4060276862076587,
     "artifacts_new_120d": 100,
     "domains_90d": []
   }
